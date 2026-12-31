@@ -5,6 +5,7 @@
 IT undergraduate at K. J. Somaiya School of Engineering, pursuing AI/ML Honours (**CGPA: 9.62/10**). I build intelligent applications and data-driven systems, and I'm exploring quantitative finance.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raghav-sodhani-772a2a282)  [![Email](https://img.shields.io/badge/Email-B83C31?style=flat-square&logo=gmail&logoColor=white)](mailto:raghavsodhani07@gmail.com)
+[Portfolio](https://raghav-sodhani-portfolio.vercel.app/)
 
 ## Technical toolkit
 
